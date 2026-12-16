@@ -24,6 +24,26 @@ export const collaborativeProjects = [
     description: 'Proyecto colaborativo para la evaluación parcial de la semana 7.',
     url: 'https://github.com/saulPariona/PROYECTO_PARCIAL-',
   },
+  {
+    name: 'SEMANA10_GRUPAL_KHALED',
+    description: 'Repositorio colaborativo correspondiente a la semana 10.',
+    url: 'https://github.com/saulPariona/SEMANA10_GRUPAL_KHALED.git',
+  },
+  {
+    name: 'SEMANA11_GRUPAL_AGUILAR',
+    description: 'Repositorio colaborativo correspondiente a la semana 11.',
+    url: 'https://github.com/saulPariona/SEMANA11_GRUPAL_AGUILAR',
+  },
+  {
+    name: 'SEMANA13_AGUILAR',
+    description: 'Repositorio colaborativo correspondiente a la semana 13.',
+    url: 'https://github.com/saulPariona/SEMANA13_AGUILAR',
+  },
+  {
+    name: 'PARCIAL_AGUILAR_SEMANA16',
+    description: 'Repositorio colaborativo correspondiente a la semana 16.',
+    url: 'https://github.com/sparionaramos2026-web/PARCIAL_AGUILAR_SEMANA16',
+  },
 ]
 
 export const ownRepositories = [
