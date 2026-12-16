@@ -354,7 +354,10 @@ export const weeks = [
     steps: ['Revisar los contenidos, enlaces y documentos de las semanas.', 'Comprobar la navegación y el funcionamiento de los recursos del portafolio.', 'Identificar aprendizajes, dificultades y aspectos que requieren más práctica.', 'Incorporar las correcciones y retroalimentación disponibles.', 'Definir objetivos de aprendizaje para continuar el desarrollo web.'],
     lab: 'Segundo consolidado y cierre académico',
     labSummary: 'Revisar los aprendizajes de la segunda parte del curso y cerrar el portafolio electrónico.',
-    repositories: [{ name: 'DAW-FINAL-SUASNABAR', url: 'https://github.com/KhaledAle/DAW-FINAL-SUASNABAR' }],
+    repositories: [
+      { name: 'DAW-FINAL-SUASNABAR', url: 'https://github.com/KhaledAle/DAW-FINAL-SUASNABAR' },
+      { name: 'PARCIAL_AGUILAR_SEMANA16', url: 'https://github.com/sparionaramos2026-web/PARCIAL_AGUILAR_SEMANA16' },
+    ],
     pdfs: [{ title: 'Informe de evaluación final — Teoría', url: week16FinalTheoryPdf }],
     reflection: 'Al finalizar el curso, reconozco que el desarrollo web requiere planificar, organizar responsabilidades, probar funcionalidades y explicar las decisiones tomadas. Pasar del frontend al backend me ayudó a comprender mejor cómo se conectan las partes de una aplicación. La práctica y la revisión de errores fueron estrategias importantes para avanzar. Como siguiente paso, quiero profundizar en seguridad, pruebas y diseño mantenible, aplicando lo aprendido en proyectos más completos.',
     sources: ['B22', 'B34', 'B49', 'B60', 'B66', 'B71', 'B72', 'B73', 'B74'],
