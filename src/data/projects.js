@@ -59,4 +59,36 @@ export const ownRepositories = [
     name: 'SEMANA2-DAW',
     url: 'https://github.com/KhaledAle/SEMANA2-DAW',
   },
+  {
+    name: 'SEMANA9-DAW',
+    url: 'https://github.com/KhaledAle/SEMANA9-DAW',
+  },
+  {
+    name: 'SEMANA9-DAW-29.10.26',
+    url: 'https://github.com/KhaledAle/SEMANA9-DAW-29.10.26',
+  },
+  {
+    name: 'SEMANA10-DAW-5.11.2026',
+    url: 'https://github.com/KhaledAle/SEMANA10-DAW-5.11.2026',
+  },
+  {
+    name: 'SEMANA11-DAW',
+    url: 'https://github.com/KhaledAle/SEMANA11-DAW',
+  },
+  {
+    name: 'SEMANA12-GRUPAL-DAW',
+    url: 'https://github.com/KhaledAle/SEMANA12-GRUPAL-DAW',
+  },
+  {
+    name: 'SEMANA13-DAW',
+    url: 'https://github.com/KhaledAle/SEMANA13-DAW',
+  },
+  {
+    name: 'SEMANA14-DAW-INDIVIDUAL',
+    url: 'https://github.com/KhaledAle/SEMANA14-DAW-INDIVIDUAL',
+  },
+  {
+    name: 'DAW-FINAL-SUASNABAR',
+    url: 'https://github.com/KhaledAle/DAW-FINAL-SUASNABAR',
+  },
 ]

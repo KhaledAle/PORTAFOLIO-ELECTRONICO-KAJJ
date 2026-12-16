@@ -27,24 +27,26 @@ export default function WeekPage() {
         <article className="panel detail-card reflection-card"><span className="panel-index">04 / REFLEXIÓN SEMANAL</span><p>{week.reflection}</p></article>
         <article className="panel detail-card sources-card"><span className="panel-index">05 / FUENTES CONSULTADAS</span><div className="source-links">{week.sources.map((code) => <ExternalLink key={code} href={bibliography[code][1]} aria-label={`${code}: ${bibliography[code][0]}`}>{code}</ExternalLink>)}</div><p>Bibliografía completa y recursos relacionados en el archivo README.md del proyecto.</p></article>
       </div>
-      <section className="lab-section">
-        <div className="lab-heading"><p className="eyebrow">EVIDENCIAS DE APRENDIZAJE</p><h2>{week.lab}</h2><p>{week.labSummary}</p></div>
-        <div className="lab-grid">
-          <article className="panel lab-info">
-            <span className="panel-index">REPOSITORIOS Y DOCUMENTOS</span>
-            {week.repositories?.length ? <div className="evidence-links">{week.repositories.map((repository) => <ExternalLink key={repository.name} href={repository.url}>{repository.name} <span aria-hidden="true">↗</span></ExternalLink>)}</div> : <p className="pending-note">Repositorio de esta práctica: pendiente de agregar.</p>}
-            {week.pdfs?.length ? week.pdfs.map((pdf) => <p className="pdf-open-link" key={pdf.url}><a href={pdf.url} target="_blank" rel="noreferrer">{pdf.title} · Abrir o descargar ↗</a></p>) : <p className="pending-note">PDF de esta semana: pendiente de agregar.</p>}
-          </article>
-          <div className="pdf-viewers">
-            {week.pdfs?.length ? week.pdfs.map((pdf) => (
-              <section className="pdf-viewer panel" key={pdf.url}>
-                <div className="pdf-title"><span className="panel-index">VISUALIZADOR · SEMANA {String(week.number).padStart(2, '0')}</span><h3>{pdf.title}</h3></div>
-                <iframe title={`${pdf.title}, semana ${week.number}`} src={pdf.url} loading="lazy" />
-              </section>
-            )) : <div className="pdf-viewer pdf-placeholder panel"><span className="panel-index">VISUALIZADOR · SEMANA {String(week.number).padStart(2, '0')}</span><p>El PDF de esta evidencia está pendiente de agregar.</p></div>}
+      {week.evidence !== false && (
+        <section className="lab-section">
+          <div className="lab-heading"><p className="eyebrow">EVIDENCIAS DE APRENDIZAJE</p><h2>{week.lab}</h2><p>{week.labSummary}</p></div>
+          <div className="lab-grid">
+            <article className="panel lab-info">
+              <span className="panel-index">REPOSITORIOS Y DOCUMENTOS</span>
+              {week.repositories?.length ? <div className="evidence-links">{week.repositories.map((repository) => <ExternalLink key={repository.name} href={repository.url}>{repository.name} <span aria-hidden="true">↗</span></ExternalLink>)}</div> : <p className="pending-note">Repositorio de esta práctica: pendiente de agregar.</p>}
+              {week.pdfs?.length ? week.pdfs.map((pdf) => <p className="pdf-open-link" key={pdf.url}><a href={pdf.url} target="_blank" rel="noreferrer">{pdf.title} · Abrir o descargar ↗</a></p>) : <p className="pending-note">PDF de esta semana: pendiente de agregar.</p>}
+            </article>
+            <div className="pdf-viewers">
+              {week.pdfs?.length ? week.pdfs.map((pdf) => (
+                <section className="pdf-viewer panel" key={pdf.url}>
+                  <div className="pdf-title"><span className="panel-index">VISUALIZADOR · SEMANA {String(week.number).padStart(2, '0')}</span><h3>{pdf.title}</h3></div>
+                  <iframe title={`${pdf.title}, semana ${week.number}`} src={pdf.url} loading="lazy" />
+                </section>
+              )) : <div className="pdf-viewer pdf-placeholder panel"><span className="panel-index">VISUALIZADOR · SEMANA {String(week.number).padStart(2, '0')}</span><p>El PDF de esta evidencia está pendiente de agregar.</p></div>}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </div>
   )
 }
